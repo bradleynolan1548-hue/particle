@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "particlecontrol",
+  "version": "${version}",
+  "name": "Particle Control",
+  "description": "Shows all particles (overriding mods that hide them), with a menu to toggle each particle and set its size from 0.5x to 5x.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.particlecontrol.ParticleControlClient"]
+  },
+  "mixins": ["particlecontrol.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
